@@ -64,6 +64,7 @@ public class User {
         return getClass().getSimpleName() + "(" +
                 "id = " + id + ", " +
                 "name = " + name + ", " +
+                "pass = " + password + ", " +
                 "email = " + email + ")";
     }
 }
